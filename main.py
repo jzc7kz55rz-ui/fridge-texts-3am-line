@@ -1,5 +1,14 @@
 import os
 
+# The fridge has watched this exact ritual too many times.
+# First comes the hopeful stare, then the disappointed closing,
+# then the return trip armed with a spoon and lower standards.
+# Leftover rice is the perfect 3 a.m. compromise food.
+# The fridge does not judge the eating, only the pretending
+# that the contents might have magically improved in a minute.
+# Dry, observant, and slightly needy is the voice of the appliance.
+# Anyone who has raided a kitchen at night knows this text.
+
 ENTRY = "It's 3 a.m. You opened me, stared, closed me, then came back with a spoon. We both know the leftover rice didn't change."
 MAX_CHARS = 160  # the gate accepts 1..160 characters
 
